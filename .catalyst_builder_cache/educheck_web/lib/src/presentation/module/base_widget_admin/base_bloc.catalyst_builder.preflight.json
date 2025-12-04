@@ -1,0 +1,1 @@
+{"services":[{"lifetime":"ServiceLifetime.transient","service":{"symbolName":"BaseBloc","library":"package:educheck_web/src/presentation/module/base_widget_admin/base_bloc.dart"},"constructorArgs":[],"exposeAs":null,"preload":false,"tags":[]}]}
